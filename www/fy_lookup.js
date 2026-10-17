@@ -8,9 +8,9 @@ export const FYLookup = {
         "dataset": "pvqr-7yc4",
         "start": parseDate("2026-07-01"),
         "end": {
-            "P": parseDate("2026-08-18"),
-            "T": parseDate("2026-08-26"),
-            "S": parseDate("2026-08-30")
+            "P": parseDate("2026-09-14"),
+            "T": parseDate("2026-09-27"),
+            "S": parseDate("2026-09-29")
         }
     },
     "FY2026": {

@@ -5,7 +5,7 @@
   },
   {
     "violation_precinct": 33,
-    "number_violations": 250
+    "number_violations": 393
   },
   {
     "violation_precinct": 124,
@@ -17,15 +17,19 @@
   },
   {
     "violation_precinct": 3,
-    "number_violations": 6
+    "number_violations": 9
   },
   {
     "violation_precinct": 14,
-    "number_violations": 352
+    "number_violations": 472
   },
   {
     "violation_precinct": 74,
-    "number_violations": 3
+    "number_violations": 5
+  },
+  {
+    "violation_precinct": 91,
+    "number_violations": 1
   },
   {
     "violation_precinct": 64,
@@ -37,31 +41,31 @@
   },
   {
     "violation_precinct": 52,
-    "number_violations": 1026
+    "number_violations": 1531
   },
   {
     "violation_precinct": 37,
-    "number_violations": 4
+    "number_violations": 5
   },
   {
     "violation_precinct": 77,
-    "number_violations": 526
+    "number_violations": 645
   },
   {
     "violation_precinct": 82,
-    "number_violations": 3
+    "number_violations": 4
   },
   {
     "violation_precinct": 84,
-    "number_violations": 419
+    "number_violations": 517
   },
   {
     "violation_precinct": 112,
-    "number_violations": 319
+    "number_violations": 442
   },
   {
     "violation_precinct": 18,
-    "number_violations": 622
+    "number_violations": 876
   },
   {
     "violation_precinct": 21,
@@ -69,7 +73,7 @@
   },
   {
     "violation_precinct": 60,
-    "number_violations": 1525
+    "number_violations": 1576
   },
   {
     "violation_precinct": 31,
@@ -77,23 +81,23 @@
   },
   {
     "violation_precinct": 120,
-    "number_violations": 293
+    "number_violations": 372
   },
   {
     "violation_precinct": 23,
-    "number_violations": 337
+    "number_violations": 485
   },
   {
     "violation_precinct": 26,
-    "number_violations": 252
+    "number_violations": 353
   },
   {
     "violation_precinct": 24,
-    "number_violations": 183
+    "number_violations": 278
   },
   {
     "violation_precinct": 47,
-    "number_violations": 1513
+    "number_violations": 2299
   },
   {
     "violation_precinct": 176,
@@ -101,31 +105,31 @@
   },
   {
     "violation_precinct": 51,
-    "number_violations": 4
+    "number_violations": 6
   },
   {
     "violation_precinct": 22,
-    "number_violations": 2
+    "number_violations": 3
   },
   {
     "violation_precinct": 138,
-    "number_violations": 1
+    "number_violations": 2
   },
   {
     "violation_precinct": 119,
-    "number_violations": 1
+    "number_violations": 2
   },
   {
     "violation_precinct": 48,
-    "number_violations": 470
+    "number_violations": 848
   },
   {
     "violation_precinct": 1,
-    "number_violations": 180
+    "number_violations": 299
   },
   {
     "violation_precinct": 57,
-    "number_violations": 1
+    "number_violations": 5
   },
   {
     "violation_precinct": 4,
@@ -137,43 +141,47 @@
   },
   {
     "violation_precinct": 110,
-    "number_violations": 616
+    "number_violations": 960
   },
   {
     "violation_precinct": 72,
-    "number_violations": 516
+    "number_violations": 518
   },
   {
     "violation_precinct": 9,
-    "number_violations": 117
-  },
-  {
-    "violation_precinct": 13,
     "number_violations": 163
   },
   {
+    "violation_precinct": 13,
+    "number_violations": 239
+  },
+  {
     "violation_precinct": 56,
-    "number_violations": 4
+    "number_violations": 5
   },
   {
     "violation_precinct": 49,
-    "number_violations": 680
+    "number_violations": 1013
   },
   {
     "violation_precinct": 79,
-    "number_violations": 539
+    "number_violations": 691
   },
   {
     "violation_precinct": 88,
-    "number_violations": 460
+    "number_violations": 709
+  },
+  {
+    "violation_precinct": 864,
+    "number_violations": 1
   },
   {
     "violation_precinct": 109,
-    "number_violations": 689
+    "number_violations": 953
   },
   {
     "violation_precinct": 66,
-    "number_violations": 328
+    "number_violations": 378
   },
   {
     "violation_precinct": 862,
@@ -185,7 +193,7 @@
   },
   {
     "violation_precinct": 108,
-    "number_violations": 444
+    "number_violations": 634
   },
   {
     "violation_precinct": 61,
@@ -201,7 +209,7 @@
   },
   {
     "violation_precinct": 126,
-    "number_violations": 1
+    "number_violations": 2
   },
   {
     "violation_precinct": 27,
@@ -209,31 +217,35 @@
   },
   {
     "violation_precinct": 68,
-    "number_violations": 853
+    "number_violations": 856
   },
   {
     "violation_precinct": 104,
-    "number_violations": 607
+    "number_violations": 871
   },
   {
     "violation_precinct": 6,
-    "number_violations": 179
+    "number_violations": 258
   },
   {
     "violation_precinct": 103,
-    "number_violations": 763
+    "number_violations": 1129
   },
   {
     "violation_precinct": 118,
-    "number_violations": 4
+    "number_violations": 6
   },
   {
     "violation_precinct": 44,
-    "number_violations": 1458
+    "number_violations": 1932
+  },
+  {
+    "violation_precinct": 130,
+    "number_violations": 1
   },
   {
     "violation_precinct": 46,
-    "number_violations": 485
+    "number_violations": 725
   },
   {
     "violation_precinct": 85,
@@ -241,7 +253,11 @@
   },
   {
     "violation_precinct": 80,
-    "number_violations": 4
+    "number_violations": 5
+  },
+  {
+    "violation_precinct": 16,
+    "number_violations": 1
   },
   {
     "violation_precinct": 53,
@@ -249,7 +265,7 @@
   },
   {
     "violation_precinct": 81,
-    "number_violations": 312
+    "number_violations": 471
   },
   {
     "violation_precinct": 144,
@@ -257,11 +273,11 @@
   },
   {
     "violation_precinct": 63,
-    "number_violations": 389
+    "number_violations": 396
   },
   {
     "violation_precinct": 10,
-    "number_violations": 220
+    "number_violations": 273
   },
   {
     "violation_precinct": 161,
@@ -269,7 +285,7 @@
   },
   {
     "violation_precinct": 75,
-    "number_violations": 854
+    "number_violations": 1218
   },
   {
     "violation_precinct": 809,
@@ -277,23 +293,27 @@
   },
   {
     "violation_precinct": 8,
-    "number_violations": 3
+    "number_violations": 4
   },
   {
     "violation_precinct": 107,
-    "number_violations": 449
+    "number_violations": 812
   },
   {
     "violation_precinct": 70,
-    "number_violations": 660
+    "number_violations": 696
+  },
+  {
+    "violation_precinct": 55,
+    "number_violations": 1
   },
   {
     "violation_precinct": 19,
-    "number_violations": 168
+    "number_violations": 257
   },
   {
     "violation_precinct": 116,
-    "number_violations": 257
+    "number_violations": 462
   },
   {
     "violation_precinct": 801,
@@ -301,43 +321,47 @@
   },
   {
     "violation_precinct": 17,
-    "number_violations": 114
+    "number_violations": 195
   },
   {
     "violation_precinct": 7,
-    "number_violations": 215
+    "number_violations": 323
   },
   {
-    "violation_precinct": 73,
-    "number_violations": 480
-  },
-  {
-    "violation_precinct": 803,
-    "number_violations": 15
-  },
-  {
-    "violation_precinct": 34,
-    "number_violations": 1126
-  },
-  {
-    "violation_precinct": 106,
-    "number_violations": 615
-  },
-  {
-    "violation_precinct": 39,
+    "violation_precinct": 206,
     "number_violations": 1
   },
   {
+    "violation_precinct": 73,
+    "number_violations": 633
+  },
+  {
+    "violation_precinct": 803,
+    "number_violations": 18
+  },
+  {
+    "violation_precinct": 34,
+    "number_violations": 1460
+  },
+  {
+    "violation_precinct": 106,
+    "number_violations": 1068
+  },
+  {
+    "violation_precinct": 39,
+    "number_violations": 8
+  },
+  {
     "violation_precinct": 78,
-    "number_violations": 208
+    "number_violations": 212
   },
   {
     "violation_precinct": 76,
-    "number_violations": 288
+    "number_violations": 307
   },
   {
     "violation_precinct": 113,
-    "number_violations": 376
+    "number_violations": 731
   },
   {
     "violation_precinct": 95,
@@ -349,23 +373,23 @@
   },
   {
     "violation_precinct": 25,
-    "number_violations": 325
+    "number_violations": 430
   },
   {
     "violation_precinct": 102,
-    "number_violations": 888
+    "number_violations": 1328
   },
   {
     "violation_precinct": 59,
-    "number_violations": 1
+    "number_violations": 2
   },
   {
     "violation_precinct": 100,
-    "number_violations": 418
+    "number_violations": 622
   },
   {
     "violation_precinct": 28,
-    "number_violations": 566
+    "number_violations": 857
   },
   {
     "violation_precinct": 163,
@@ -373,7 +397,7 @@
   },
   {
     "violation_precinct": 2,
-    "number_violations": 3
+    "number_violations": 4
   },
   {
     "violation_precinct": 171,
@@ -381,7 +405,7 @@
   },
   {
     "violation_precinct": 11,
-    "number_violations": 3
+    "number_violations": 4
   },
   {
     "violation_precinct": 807,
@@ -389,19 +413,19 @@
   },
   {
     "violation_precinct": 41,
-    "number_violations": 469
+    "number_violations": 478
   },
   {
     "violation_precinct": 83,
-    "number_violations": 733
+    "number_violations": 1043
   },
   {
     "violation_precinct": 121,
-    "number_violations": 244
+    "number_violations": 310
   },
   {
     "violation_precinct": 30,
-    "number_violations": 570
+    "number_violations": 818
   },
   {
     "violation_precinct": 808,
@@ -409,15 +433,15 @@
   },
   {
     "violation_precinct": 15,
-    "number_violations": 3
+    "number_violations": 4
   },
   {
     "violation_precinct": 101,
-    "number_violations": 354
+    "number_violations": 632
   },
   {
     "violation_precinct": 94,
-    "number_violations": 258
+    "number_violations": 370
   },
   {
     "violation_precinct": 54,
@@ -428,20 +452,24 @@
     "number_violations": 521
   },
   {
+    "violation_precinct": 12,
+    "number_violations": 1
+  },
+  {
     "violation_precinct": 89,
     "number_violations": 5
   },
   {
     "violation_precinct": 96,
-    "number_violations": 5
+    "number_violations": 6
   },
   {
     "violation_precinct": 40,
-    "number_violations": 640
+    "number_violations": 962
   },
   {
     "violation_precinct": 123,
-    "number_violations": 187
+    "number_violations": 234
   },
   {
     "violation_precinct": 802,
@@ -449,83 +477,99 @@
   },
   {
     "violation_precinct": 45,
-    "number_violations": 736
+    "number_violations": 1085
   },
   {
     "violation_precinct": 43,
-    "number_violations": 941
+    "number_violations": 1666
   },
   {
     "violation_precinct": 69,
-    "number_violations": 918
+    "number_violations": 923
   },
   {
     "violation_precinct": 0,
-    "number_violations": 695
+    "number_violations": 953
   },
   {
     "violation_precinct": 42,
-    "number_violations": 667
+    "number_violations": 958
   },
   {
     "violation_precinct": 71,
-    "number_violations": 401
-  },
-  {
-    "violation_precinct": 98,
-    "number_violations": 5
-  },
-  {
-    "violation_precinct": 90,
     "number_violations": 405
   },
   {
+    "violation_precinct": 98,
+    "number_violations": 7
+  },
+  {
+    "violation_precinct": 90,
+    "number_violations": 613
+  },
+  {
     "violation_precinct": 115,
-    "number_violations": 1214
+    "number_violations": 1583
   },
   {
     "violation_precinct": 20,
-    "number_violations": 226
+    "number_violations": 291
   },
   {
     "violation_precinct": 67,
-    "number_violations": 771
+    "number_violations": 773
   },
   {
     "violation_precinct": 143,
-    "number_violations": 1
+    "number_violations": 2
   },
   {
     "violation_precinct": 5,
-    "number_violations": 179
+    "number_violations": 277
   },
   {
     "violation_precinct": 806,
     "number_violations": 3
   },
   {
-    "violation_precinct": 50,
-    "number_violations": 586
-  },
-  {
-    "violation_precinct": 38,
+    "violation_precinct": 93,
     "number_violations": 1
   },
   {
+    "violation_precinct": 50,
+    "number_violations": 875
+  },
+  {
+    "violation_precinct": 141,
+    "number_violations": 2
+  },
+  {
+    "violation_precinct": 38,
+    "number_violations": 2
+  },
+  {
     "violation_precinct": 32,
-    "number_violations": 878
+    "number_violations": 1143
+  },
+  {
+    "violation_precinct": 220,
+    "number_violations": 1
   },
   {
     "violation_precinct": 86,
-    "number_violations": 3
+    "number_violations": 8
   },
   {
     "violation_precinct": 97,
-    "number_violations": 6
+    "number_violations": 7
   },
   {
     "violation_precinct": 114,
-    "number_violations": 1208
+    "number_violations": 1436
+  },
+  {
+    "violation_precinct": 155,
+    "number_violations": 1
   },
   {
     "violation_precinct": 804,
@@ -533,7 +577,7 @@
   },
   {
     "violation_precinct": 105,
-    "number_violations": 654
+    "number_violations": 959
   },
   {
     "violation_precinct": 129,
@@ -541,11 +585,15 @@
   },
   {
     "violation_precinct": 36,
-    "number_violations": 2
+    "number_violations": 3
   },
   {
     "violation_precinct": 122,
-    "number_violations": 323
+    "number_violations": 412
+  },
+  {
+    "violation_precinct": 35,
+    "number_violations": 1
   },
   {
     "violation_precinct": 162,
@@ -553,6 +601,6 @@
   },
   {
     "violation_precinct": 111,
-    "number_violations": 549
+    "number_violations": 705
   }
 ]
